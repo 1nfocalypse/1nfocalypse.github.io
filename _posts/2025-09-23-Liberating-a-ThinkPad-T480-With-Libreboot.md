@@ -263,7 +263,7 @@ sudo ./flashprog -p serprog:dev=/dev/ttyACM0 -w ../../bin/t480_vfsp_16mb/<target
 This will take some time. Once it is complete, disconnect your flashing device, reconnect the batteries, reassemble the device, and turn on the device. It will take a while to
 boot - this is normal. Your BIOS/UEFI screen *should* now be replaced with either SeaBIOS or GRUB, and you have completed the process of flashing Libreboot. Congratulations!
 
-### Part 5: Aftermath and Other Considerations
+## Part 5: Aftermath and Other Considerations
 For errata published by LibreBoot (which this guide attempts to properly cover by default) or information on troubleshooting, please consult the [Libreboot post-installation guide](https://libreboot.org/docs/install/t480.html#post-installation).
 Once again, please consider hardening your Libreboot installation if that is part of your threat model. Additionally, if you used one of the normal payloads, please see the documentation
 on [full-disk encryption](https://libreboot.org/docs/linux/grub_hardening.html#full-disk-encryption). AES-256 is largely the recommended algorithm for this due to the inclusion of AES-NI on
