@@ -12,6 +12,8 @@ tags:
 The past few days, I took an interest in Java's ThreadLocalRandom implementation while working on a project with [Daeda1usUK](https://github.com/Daeda1usUK). It's a fairly non-standard PRNG marked as not cryptographically secure, but I couldn't find an actual implementation breaking it or even a description of how to do so. So, I wanted to fill that gap, and 
 provide a definite bound on security for the generator, particularly given that it can be misused in sensitive contexts.
 
+Note: This blog post was made as a consequence of an investigation resulting in [CVE-2025-59390](https://www.cve.org/CVERecord?id=CVE-2025-59390), an authentication vulnerability in Apache Druid.
+
 # Background
 ### What even is ThreadLocalRandom, and Why Do I Care?
 ThreadLocalRandom is Java's means of allowing threading-compatible pseudorandom number generation. This is done such that each thread can have access to its own unique stream of pseudorandom numbers, in turn allowing for more effective parallelization requiring them rather than relying on a single, non-parallelizable stream. However, ThreadLocalRandom doesn't use a 
