@@ -58,17 +58,25 @@ plugins:
 author:
   name   : "1nfocalypse"
   avatar : "/assets/images/biopicsite.jpg"
-  bio    : "GCC Contributor (C++26 Philox Engine). Cryptography enthusiast. Somebody let me yap at DEFCON once. Your effort to remain what you are is what limits you."
+  bio    : "GCC Contributor (libstdc++, OpenMP). Cryptography enthusiast. Somebody let me yap at DEFCON once. Your effort to remain what you are is what limits you."
   links:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/1nfocalypse"
+
+    - label: "Codeberg"
+      icon: "fab fa-fw fa-codeberg"
+      url: "https://codeberg.org/1nfocalypse"
 
 footer:
   links:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/1nfocalypse"
+
+    - label: "Codeberg"
+      icon: "fab fa-fw fa-codeberg"
+      url: "https://codeberg.org/1nfocalypse"
 
 defaults:
   # _posts
